@@ -1,8 +1,10 @@
 # Hey, I'm Jesse 👋
 
-**Software Engineer & Growth Operator** — I build intelligent systems and partner with creators to launch digital products.
+**Full-Stack Developer & Applied AI Engineer** — I build backend APIs, web applications, and applied AI tools.
 
-Currently: Final-year B.Tech CS & AI at VIT Chennai. Former SWE Intern at Hyundai Motor India. Building [Growth Operating](https://jesseman-dev.vercel.app).
+Based in Chennai, India. B.Tech in Computer Science and Engineering (AI & Robotics), VIT Chennai, Class of 2026. At Hyundai Motor India, I analyzed factory robot sensor data and built a dashboard for an ISO audit.
+
+I run [Meridius AI](https://meridius.shop/), where I design and build websites for small businesses.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/njd-jesse)
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jesseman-dev.vercel.app)
@@ -69,15 +71,15 @@ Currently: Final-year B.Tech CS & AI at VIT Chennai. Former SWE Intern at Hyunda
 ### 🛠 Full-Stack & Backend
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**Real-time Chat API**](https://github.com/Jesseman-418/realtime-chat-api) | Chat backend — WebSockets, JWT auth, rooms, typing indicators, 20 tests. | FastAPI, SQLAlchemy |
-| [**TaskFlow**](https://github.com/Jesseman-418/taskflow) | Full-stack Kanban board — drag-and-drop, search/filter, server actions. | Next.js 14, Prisma, TypeScript |
+| [**TaskFlow**](https://github.com/Jesseman-418/taskflow) | Kanban workspace with drag-and-drop, task search and filters, and a PostgreSQL-backed REST API. [Live demo](https://taskflow-omega-green.vercel.app/) | TypeScript, Next.js, Prisma, Supabase |
+| [**Real-time Chat API**](https://github.com/Jesseman-418/realtime-chat-api) | JWT-authenticated WebSocket chat with rooms, presence, typing indicators, and searchable message history. [Live API docs](https://realtime-chat-api-production-b9abe7bd.up.railway.app/docs) | Python, FastAPI, SQLAlchemy |
+| [**Zero-Trust API Gateway**](https://github.com/Jesseman-418/zero-trust-api-gateway) | Reverse-proxy demo with JWT/JWKS validation, RBAC and ABAC, per-identity rate limits, and hash-chained audit logs. [Live proxy demo](https://zero-trust-api-gateway-production-6d1ffdef.up.railway.app/api/public/demo) | Node.js, Express, JWT/JWKS |
 | [**PollChain**](https://github.com/Jesseman-418/Pollchain-frontend) | Blockchain voting app — MetaMask integration, live results. | Next.js, ethers.js, TypeScript |
-| [**Growth Operating**](https://github.com/Jesseman-418/portfolio-site) | Business site for creator partnerships — revenue calculator, dark UI. | Next.js 14, Tailwind CSS |
 
 ### ⌨️ CLI & Systems
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**JobHunt**](https://github.com/Jesseman-418/jobhunt) | CLI job tracker — add, filter, stats dashboard, CSV export. Pure-Go SQLite. | Go, Cobra, SQLite |
+| [**JobHunt**](https://github.com/Jesseman-418/jobhunt) | Track job applications from the terminal, filter by status, view response statistics, and export to CSV. [CLI walkthrough](https://jobhunt-self-one.vercel.app/) | Go, Cobra, SQLite |
 
 ### 📄 Published Research
 | Paper | Description |
