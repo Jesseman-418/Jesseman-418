@@ -2,12 +2,14 @@
 
 **Full-Stack Developer & Applied AI Engineer** — I build backend APIs, web applications, and applied AI tools.
 
+**Live portfolio** · [jesseman-dev.vercel.app](https://jesseman-dev.vercel.app/)
+
 Based in Chennai, India. B.Tech in Computer Science and Engineering (AI & Robotics), VIT Chennai, Class of 2026. At Hyundai Motor India, I analyzed factory robot sensor data and built a dashboard for an ISO audit.
 
 I run [Meridius AI](https://meridius.shop/), where I design and build websites for small businesses.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/njd-jesse)
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jesseman-dev.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jesseman-dev.vercel.app/)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/JessE1811)
 
 ---
