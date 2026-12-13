@@ -1,12 +1,12 @@
 # Hey, I'm Jesse 👋
 
-**Full-Stack Developer & Applied AI Engineer** — I build backend APIs, web applications, and applied AI tools.
+**Applied AI Engineer** · I started in full-stack development. Now I focus on AI agents, retrieval-augmented generation (RAG) and model evaluation.
 
 **Live portfolio** · [jesseman-dev.vercel.app](https://jesseman-dev.vercel.app/)
 
 Based in Chennai, India. B.Tech in Computer Science and Engineering (AI & Robotics), VIT Chennai, Class of 2026. At Hyundai Motor India, I analyzed factory robot sensor data and built a dashboard for an ISO audit.
 
-I run [Meridius AI](https://meridius.shop/), where I design and build websites for small businesses.
+I founded [Meridius AI](https://meridius.shop/) to help local contractors automate tasks like sorting enquiries and scheduling follow-ups.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/njd-jesse)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jesseman-dev.vercel.app/)
@@ -65,6 +65,10 @@ I run [Meridius AI](https://meridius.shop/), where I design and build websites f
 ### 🔬 AI / Machine Learning
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [**ApplyPilot**](https://github.com/Jesseman-418/applypilot-ai-agent) | Matches job requirements to past projects and drafts editable outreach. Optional AI mode checks project evidence through tool calls. | Next.js, React, OpenAI API |
+| [**ShadowOS**](https://github.com/Jesseman-418/ShadowOS) | Five agents coordinate creator research, personalised outreach and reply analysis. | Python, FastAPI, Gemini, Next.js |
+| [**Predictive Maintenance**](https://github.com/Jesseman-418/predictive-maintenance-ml) | Estimates equipment failure risk from sensor readings and checks for changes in incoming data. | Python, FastAPI |
+| [**Support Ticket Routing**](https://github.com/Jesseman-418/support-ticket-routing) | Routes support requests by intent and flags low-confidence predictions for review. | TF-IDF, logistic regression, FastAPI |
 | [**ViT Activation Functions**](https://github.com/Jesseman-418/vit-activation-functions-capstone) | Capstone research — impact of activation functions on Vision Transformers. 93.68% accuracy on CIFAR-10. | PyTorch, timm, DINO SSL |
 | [**Data Cleaning Env**](https://github.com/Jesseman-418/data-cleaning-env) | RL environment for training AI agents to clean messy data. 3 difficulty tiers. *(Scaler x Meta Hackathon)* | FastAPI, Gradio, PyTorch |
 | [**DocQA AI**](https://github.com/Jesseman-418/docqa-ai) | Document Q&A using RAG — upload PDFs, ask questions, get cited answers. | FAISS, Sentence-Transformers, Streamlit |
@@ -73,6 +77,7 @@ I run [Meridius AI](https://meridius.shop/), where I design and build websites f
 ### 🛠 Full-Stack & Backend
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [**Webhook Studio**](https://github.com/Jesseman-418/webhook-studio) | Signs webhook deliveries, retries temporary failures and shows each attempt in a test dashboard. | Go, TypeScript, HMAC |
 | [**TaskFlow**](https://github.com/Jesseman-418/taskflow) | Kanban workspace with drag-and-drop, task search and filters, and a PostgreSQL-backed REST API. [Live demo](https://taskflow-omega-green.vercel.app/) | TypeScript, Next.js, Prisma, Supabase |
 | [**Real-time Chat API**](https://github.com/Jesseman-418/realtime-chat-api) | JWT-authenticated WebSocket chat with rooms, presence, typing indicators, and searchable message history. [Live API docs](https://realtime-chat-api-production-b9abe7bd.up.railway.app/docs) | Python, FastAPI, SQLAlchemy |
 | [**Zero-Trust API Gateway**](https://github.com/Jesseman-418/zero-trust-api-gateway) | Reverse-proxy demo with JWT/JWKS validation, RBAC and ABAC, per-identity rate limits, and hash-chained audit logs. [Live proxy demo](https://zero-trust-api-gateway-production-6d1ffdef.up.railway.app/api/public/demo) | Node.js, Express, JWT/JWKS |
