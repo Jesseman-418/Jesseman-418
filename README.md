@@ -2,8 +2,6 @@
 
 **Applied AI Engineer** · I started in full-stack development. Now I focus on AI agents, retrieval-augmented generation (RAG) and model evaluation.
 
-**Live portfolio** · [jesseman-dev.vercel.app](https://jesseman-dev.vercel.app/)
-
 Based in Chennai, India. B.Tech in Computer Science and Engineering (AI & Robotics), VIT Chennai, Class of 2026. At Hyundai Motor India, I analyzed factory robot sensor data and built a dashboard for an ISO audit.
 
 I founded [Meridius AI](https://meridius.shop/) to help local contractors automate tasks like sorting enquiries and scheduling follow-ups.
